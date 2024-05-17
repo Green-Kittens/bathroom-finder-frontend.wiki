@@ -3,7 +3,7 @@
 You will need
 - an iOS or Android mobile device with the [Expo Go app](https://expo.dev/go) installed
 - a computer with [`yarn`](https://yarnpkg.com/) installed
-- a direct network connection between the two ([tutorial]())
+- a direct network connection between the two ([tutorial](https://github.com/Green-Kittens/bathroom-finder-frontend/wiki/Connecting-your-mobile-device-directly-to-your-computer))
 
 # Running the App
 1. Clone the main branch of this repository
