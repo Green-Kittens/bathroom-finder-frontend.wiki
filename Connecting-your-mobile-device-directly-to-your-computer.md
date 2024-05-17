@@ -12,3 +12,20 @@ Note: we take no responsibility for any data uses or phone plan charges this met
 1. Connect your laptop to your phone's hotspot
 1. Scan the QR code
 1. should connect, otherwise move onto next option
+
+# Option 3: Tailscale
+
+[Tailscale](https://tailscale.com/) is a vpn service, but rather than providing a server through which your traffic is routed, it connects two of your own devices together. It is free to use.
+
+## To establish a vpn connection between your two devices:
+1. Create a tailscale account by clicking "Get Started" on the homepage
+1. Install the tailsale app on both your laptop and mobile device
+1. Sign in to the tailscale app on both devices on the same account
+
+## To route the Expo Go connection through tailscale
+1. Run `yarn start` on your laptop
+1. Do not scan the QR code. Instead, note the URL printed below the QR code. For example `exp://192.168.0.1:8081`.
+1. Replace the ip address in this URL (in the example `192.168.0.1`) with the tailscale address of your device
+    1. Go to either tailscale app and look at the list of devices. They will automatically be named after the hostname of the devices, but might modify them slightly (example: replacing spaces with underscores, etc.). 
+    1. You can use this name as a replacement for an IP address. For instace, if your laptop's name is `maple`, then the URL would become `exp://maple:8081`. 
+1. Type this new url into the browser on your mobile device and then it will redirect you to the Expo Go app.
